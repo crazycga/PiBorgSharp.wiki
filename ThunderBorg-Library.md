@@ -1,3 +1,5 @@
+# NOTE: THIS PROJECT IS IN A STATE OF FLUX AT THE MOMENT
+
 # ThunderSharp
 
 [![NuGet Package](https://github.com/crazycga/ThunderSharp/actions/workflows/dotnet.yml/badge.svg)](https://github.com/crazycga/ThunderSharp/actions/workflows/dotnet.yml)  [![CodeQL](https://github.com/crazycga/ThunderSharp/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/crazycga/ThunderSharp/actions/workflows/codeql-analysis.yml)
