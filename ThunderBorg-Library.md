@@ -1,8 +1,6 @@
 # ThunderSharp
 
-[![NuGet Package](https://github.com/crazycga/ThunderSharp/actions/workflows/dotnet.yml/badge.svg)](https://github.com/crazycga/ThunderSharp/actions/workflows/dotnet.yml)
-
-[![CodeQL](https://github.com/crazycga/ThunderSharp/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/crazycga/ThunderSharp/actions/workflows/codeql-analysis.yml)
+[![NuGet Package](https://github.com/crazycga/ThunderSharp/actions/workflows/dotnet.yml/badge.svg)](https://github.com/crazycga/ThunderSharp/actions/workflows/dotnet.yml)[![CodeQL](https://github.com/crazycga/ThunderSharp/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/crazycga/ThunderSharp/actions/workflows/codeql-analysis.yml)
 
 ## Overview
 This project is a .NET Core implementation of the control library for the ThunderBorg controller for the PiBorg: https://www.piborg.org/
