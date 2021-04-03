@@ -1,9 +1,13 @@
 The commands in the libraries contain commonalities.  This chart keeps track of them for cross-library compatibility and consistency.
 
 | *Command* | *ThunderBorg* | *Diabolo* | *ZeroBorg* | *UltraBorg* |
+
 | I2C_MAX_LEN | 6 | 4 | 4 / 24 | 4 |
+
 | I2C_ID | 0x15 | 0x37 | 0x40 | 0x36 |
+
 | --------- | ------------- | --------- | --------- | --------- |
+
 | COMMAND_SET_LED |  |  | 0x01 |  |
 | COMMAND_GET_LED |  |  | 0x02 |  |
 | COMMAND_SET_LED1 | 0x01 |  |  |  |
