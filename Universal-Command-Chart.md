@@ -46,7 +46,6 @@ The commands in the libraries contain commonalities.  This chart keeps track of 
 | COMMAND_GET_ENC_SPEED |  | 0x1D |  |  |
 | COMMAND_SET_ENABLED |  | 0x1E |  |  |
 | COMMAND_GET_ENABLED |  | 0x1F |  |  |
-|  |  |  |  |  |
 | COMMAND_GET_BATT_VOLT | 0x15 |  |  |  |
 | COMMAND_SET_BATT_LIMITS | 0x16 |  |  |  |
 | COMMAND_GET_BATT_LIMITS | 0x17 |  |  |  |
